@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 194" width="100%" role="img" aria-label="Interests outside the editor: UI Craft, System Design, Problem Solving, Gaming">
+  <defs>
+    <linearGradient id="marqueeShell" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071022" />
+      <stop offset="100%" stop-color="#0c203e" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f2342" />
+      <stop offset="100%" stop-color="#09152b" />
+    </linearGradient>
+    <linearGradient id="topStripeCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <linearGradient id="fadeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#081226" stop-opacity="1" />
+      <stop offset="100%" stop-color="#081226" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="fadeRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b1d39" stop-opacity="0" />
+      <stop offset="100%" stop-color="#0b1d39" stop-opacity="1" />
+    </linearGradient>
+    <clipPath id="trackViewport">
+      <rect x="24" y="48" width="932" height="126" rx="10" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer container -->
+  <rect x="1" y="1" width="978" height="192" rx="16" fill="url(#marqueeShell)" stroke="#0ea5e9" stroke-opacity="0.45" stroke-width="1.5" />
+
+  <!-- Header row -->
+  <circle cx="32" cy="27" r="4" fill="#22d3ee" />
+  <text x="45" y="31" fill="#7dd3fc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.2">
+    OUTSIDE THE EDITOR
+  </text>
+  <text x="954" y="31" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1">
+    RECHARGE // EXPLORE // SHIP
+  </text>
+
+  <!-- Scrolling track -->
+  <g clip-path="url(#trackViewport)">
+    <g transform="translate(24, 52)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-960 0" dur="22s" repeatCount="indefinite" />
+
+        <!-- SET 1 (4 cards × 240px stride = 960px) -->
+        <!-- Card 1 -->
+        <g transform="translate(0, 0)">
+          <rect x="0" y="0" width="220" height="116" rx="12" fill="url(#cardGrad)" stroke="#1e3a5f" stroke-width="1.2" />
+          <rect x="0" y="0" width="220" height="3" rx="1.5" fill="url(#topStripeCyan)" />
+          <rect x="18" y="18" width="34" height="34" rx="8" fill="#082f49" stroke="#06b6d4" stroke-opacity="0.5" />
+          <path d="M27 35 L35 28 L43 35 L35 42 Z" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linejoin="round" />
+          <text x="18" y="75" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">UI Craft &amp; Design</text>
+          <text x="18" y="96" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Interfaces, 3D &amp; layouts</text>
+        </g>
+
+        <!-- Card 2 -->
+        <g transform="translate(240, 0)">
+          <rect x="0" y="0" width="220" height="116" rx="12" fill="url(#cardGrad)" stroke="#1e3a5f" stroke-width="1.2" />
+          <rect x="0" y="0" width="220" height="3" rx="1.5" fill="url(#topStripeCyan)" />
+          <rect x="18" y="18" width="34" height="34" rx="8" fill="#082f49" stroke="#3b82f6" stroke-opacity="0.5" />
+          <circle cx="30" cy="30" r="3" fill="none" stroke="#38bdf8" stroke-width="1.8" />
+          <circle cx="40" cy="40" r="3" fill="none" stroke="#38bdf8" stroke-width="1.8" />
+          <path d="M32.5 32.5 L37.5 37.5" stroke="#38bdf8" stroke-width="1.8" />
+          <text x="18" y="75" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">System Architecture</text>
+          <text x="18" y="96" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">APIs, schemas &amp; auth</text>
+        </g>
+
+        <!-- Card 3 -->
+        <g transform="translate(480, 0)">
+          <rect x="0" y="0" width="220" height="116" rx="12" fill="url(#cardGrad)" stroke="#1e3a5f" stroke-width="1.2" />
+          <rect x="0" y="0" width="220" height="3" rx="1.5" fill="url(#topStripeCyan)" />
+          <rect x="18" y="18" width="34" height="34" rx="8" fill="#082f49" stroke="#06b6d4" stroke-opacity="0.5" />
+          <path d="M29 31 L25 35 L29 39 M41 31 L45 35 L41 39 M37 29 L33 41" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          <text x="18" y="75" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Problem Solving</text>
+          <text x="18" y="96" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">DSA &amp; rapid prototypes</text>
+        </g>
+
+        <!-- Card 4 -->
+        <g transform="translate(720, 0)">
+          <rect x="0" y="0" width="220" height="116" rx="12" fill="url(#cardGrad)" stroke="#1e3a5f" stroke-width="1.2" />
+          <rect x="0" y="0" width="220" height="3" rx="1.5" fill="url(#topStripeCyan)" />
+          <rect x="18" y="18" width="34" height="34" rx="8" fill="#082f49" stroke="#3b82f6" stroke-opacity="0.5" />
+          <rect x="25" y="29" width="20" height="12" rx="4" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+          <circle cx="30" cy="35" r="1.4" fill="#60a5fa" />
+          <circle cx="40" cy="35" r="1.4" fill="#60a5fa" />
+          <text x="18" y="75" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Gaming &amp; Music</text>
+          <text x="18" y="96" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Reset, focus &amp; recharge</text>
+        </g>
+
+        <!-- SET 2 (exact clone offset by +960px for seamless loop) -->
+        <g transform="translate(960, 0)">
+          <rect x="0" y="0" width="220" height="116" rx="12" fill="url(#cardGrad)" stroke="#1e3a5f" stroke-width="1.2" />
+          <rect x="0" y="0" width="220" height="3" rx="1.5" fill="url(#topStripeCyan)" />
+          <rect x="18" y="18" width="34" height="34" rx="8" fill="#082f49" stroke="#06b6d4" stroke-opacity="0.5" />
+          <path d="M27 35 L35 28 L43 35 L35 42 Z" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linejoin="round" />
+          <text x="18" y="75" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">UI Craft &amp; Design</text>
+          <text x="18" y="96" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Interfaces, 3D &amp; layouts</text>
+        </g>
+
+        <g transform="translate(1200, 0)">
+          <rect x="0" y="0" width="220" height="116" rx="12" fill="url(#cardGrad)" stroke="#1e3a5f" stroke-width="1.2" />
+          <rect x="0" y="0" width="220" height="3" rx="1.5" fill="url(#topStripeCyan)" />
+          <rect x="18" y="18" width="34" height="34" rx="8" fill="#082f49" stroke="#3b82f6" stroke-opacity="0.5" />
+          <circle cx="30" cy="30" r="3" fill="none" stroke="#38bdf8" stroke-width="1.8" />
+          <circle cx="40" cy="40" r="3" fill="none" stroke="#38bdf8" stroke-width="1.8" />
+          <path d="M32.5 32.5 L37.5 37.5" stroke="#38bdf8" stroke-width="1.8" />
+          <text x="18" y="75" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">System Architecture</text>
+          <text x="18" y="96" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">APIs, schemas &amp; auth</text>
+        </g>
+
+        <g transform="translate(1440, 0)">
+          <rect x="0" y="0" width="220" height="116" rx="12" fill="url(#cardGrad)" stroke="#1e3a5f" stroke-width="1.2" />
+          <rect x="0" y="0" width="220" height="3" rx="1.5" fill="url(#topStripeCyan)" />
+          <rect x="18" y="18" width="34" height="34" rx="8" fill="#082f49" stroke="#06b6d4" stroke-opacity="0.5" />
+          <path d="M29 31 L25 35 L29 39 M41 31 L45 35 L41 39 M37 29 L33 41" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          <text x="18" y="75" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Problem Solving</text>
+          <text x="18" y="96" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">DSA &amp; rapid prototypes</text>
+        </g>
+
+        <g transform="translate(1680, 0)">
+          <rect x="0" y="0" width="220" height="116" rx="12" fill="url(#cardGrad)" stroke="#1e3a5f" stroke-width="1.2" />
+          <rect x="0" y="0" width="220" height="3" rx="1.5" fill="url(#topStripeCyan)" />
+          <rect x="18" y="18" width="34" height="34" rx="8" fill="#082f49" stroke="#3b82f6" stroke-opacity="0.5" />
+          <rect x="25" y="29" width="20" height="12" rx="4" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+          <circle cx="30" cy="35" r="1.4" fill="#60a5fa" />
+          <circle cx="40" cy="35" r="1.4" fill="#60a5fa" />
+          <text x="18" y="75" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Gaming &amp; Music</text>
+          <text x="18" y="96" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Reset, focus &amp; recharge</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Soft left/right edge fade -->
+    <rect x="24" y="48" width="36" height="126" fill="url(#fadeLeft)" />
+    <rect x="920" y="48" width="36" height="126" fill="url(#fadeRight)" />
+  </g>
+</svg>
